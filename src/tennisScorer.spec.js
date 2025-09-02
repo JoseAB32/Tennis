@@ -127,4 +127,32 @@ describe("TennisScorer", () => {
     expect(scorer.showScore()).toEqual("Advantage Player 2");
   } );
 
+  //Jugador 1 gana el juego desde ventaja 5-3 --> "Game for Player 1"
+  it("Jugador 1 gana el juego desde ventaja 5-3", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Game for Player 1");
+  } );
+
+  //Jugador 2 gana el juego desde ventaja 3-5 --> "Game for Player 2"
+  it("Jugador 2 gana el juego desde ventaja 3-5", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Game for Player 2");
+  } );
+
 });

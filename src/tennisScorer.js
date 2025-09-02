@@ -15,6 +15,9 @@ class TennisScorer {
   } 
 
   showScore() {
+    if (this.player1Points >= 4 && this.player1Points - this.player2Points >= 2) {  
+      return "Game for Player 1";
+    }
     return `${this.ObtenerPuntos(this.player1Points)} - ${this.ObtenerPuntos(this.player2Points)}`; 
   }
 
@@ -23,7 +26,7 @@ class TennisScorer {
   }
   
   player2Scores() {
-    this.player1Points++;
+    this.player2Points++;
   }
 }
 export default TennisScorer;

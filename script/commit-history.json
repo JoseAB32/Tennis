@@ -114,12 +114,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "2d17c8b9e1294e2c403750601b95ee25eecc235d",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-02T04:14:34.000Z",
       "message": "feat: Player 1 gana el juego dejando a 0 al otro",
-      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/2d17c8b9e1294e2c403750601b95ee25eecc235d"
     },
     "stats": {
       "total": 44,
@@ -131,5 +131,24 @@
     "test_count": 7,
     "failed_tests": 2,
     "conclusion": "failure"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-02T04:18:06.000Z",
+      "message": "feat: Player 2 se adelanta con un punto a 0",
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+    },
+    "stats": {
+      "total": 5,
+      "additions": 4,
+      "deletions": 1,
+      "date": "2025-09-02"
+    },
+    "coverage": 92.86,
+    "test_count": 7,
+    "failed_tests": 0,
+    "conclusion": "success"
   }
 ]

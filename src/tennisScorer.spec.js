@@ -26,4 +26,22 @@ describe("TennisScorer", () => {
     scorer.player1Scores();
     expect(scorer.showScore()).toEqual("40 - Love");
   });
+
+  //Jugador 1 marca 4 puntos y gana el juego
+  it("El Jugador 1 marca 4 puntos y gana el juego", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    expect(scorer.showScore()).toEqual("Game for Player 1");
+  });
+
+  //Jugador 2 marca 1 punto y jugador 1 en cero --> "Love - 15"
+  it("Jugador 2 marca un punto y el jugador en cero", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Love - 15");
+  });
+
 });

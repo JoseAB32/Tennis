@@ -15,6 +15,13 @@ class TennisScorer {
   } 
 
   showScore() {
+    
+    if (this.player1Points >= 3 && this.player2Points >= 3) {
+      if (this.player1Points === this.player2Points) {
+        return "Deuce";
+      }
+    }  
+
     if (this.player1Points >= 4 && this.player1Points - this.player2Points >= 2) {  
       return "Game for Player 1";
     }

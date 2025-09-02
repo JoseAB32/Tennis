@@ -89,4 +89,16 @@ describe("TennisScorer", () => {
     expect(scorer.showScore()).toEqual("30 - 30");
   });
 
+  //empate 3-3 --> "Deuce"
+  it("empate 3-3", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Deuce");
+  });
+
 });

@@ -114,4 +114,17 @@ describe("TennisScorer", () => {
     expect(scorer.showScore()).toEqual("Advantage Player 1");
   });
 
+  //Jugador 2 ventaja 3-4 --> "Advantage Player 2"  
+  it("Jugador 2 ventaja 3-4", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Advantage Player 2");
+  } );
+
 });

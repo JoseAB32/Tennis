@@ -209,12 +209,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "4b7dd5b46e22ba7ebba087c4b353160ce3739763",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-02T04:29:15.000Z",
       "message": "feat: jugador puede ponerse en Advantage",
-      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/4b7dd5b46e22ba7ebba087c4b353160ce3739763"
     },
     "stats": {
       "total": 19,
@@ -224,6 +224,25 @@
     },
     "coverage": 95.24,
     "test_count": 14,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-02T04:30:40.000Z",
+      "message": "feat: jugador dos puede ponerse en Advantage",
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+    },
+    "stats": {
+      "total": 16,
+      "additions": 16,
+      "deletions": 0,
+      "date": "2025-09-02"
+    },
+    "coverage": 95.65,
+    "test_count": 15,
     "failed_tests": 0,
     "conclusion": "success"
   }

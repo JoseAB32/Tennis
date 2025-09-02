@@ -71,4 +71,22 @@ describe("TennisScorer", () => {
     expect(scorer.showScore()).toEqual("Game for Player 2");
   });
 
+  //empate 1-1 --> "15 - 15"
+  it("empate 1-1", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("15 - 15");
+  });
+
+  //empate 2-2 --> "30 - 30"
+  it("empate 2-2", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("30 - 30");
+  });
+
 });

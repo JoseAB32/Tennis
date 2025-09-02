@@ -101,4 +101,17 @@ describe("TennisScorer", () => {
     expect(scorer.showScore()).toEqual("Deuce");
   });
 
+  //Jugador 1 ventaja 4-3 --> "Advantage Player 1"
+  it("Jugador 1 ventaja 4-3", () => {
+    const scorer = new TennisScorer();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Advantage Player 1");
+  });
+
 });

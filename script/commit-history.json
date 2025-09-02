@@ -190,12 +190,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "4388dbef1dd871f02b4f13600dd866576f55a1da",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-02T04:25:55.000Z",
       "message": "feat: pueden empatar a 3, Deuce",
-      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/4388dbef1dd871f02b4f13600dd866576f55a1da"
     },
     "stats": {
       "total": 19,
@@ -205,6 +205,25 @@
     },
     "coverage": 94.74,
     "test_count": 13,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-02T04:29:15.000Z",
+      "message": "feat: jugador puede ponerse en Advantage",
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+    },
+    "stats": {
+      "total": 19,
+      "additions": 18,
+      "deletions": 1,
+      "date": "2025-09-02"
+    },
+    "coverage": 95.24,
+    "test_count": 14,
     "failed_tests": 0,
     "conclusion": "success"
   }

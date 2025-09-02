@@ -133,12 +133,12 @@
     "conclusion": "failure"
   },
   {
-    "sha": "HEAD",
+    "sha": "863119a70b8b8ab920076479f7168d05da88a42d",
     "author": "JoseAB32",
     "commit": {
       "date": "2025-09-02T04:18:06.000Z",
       "message": "feat: Player 2 se adelanta con un punto a 0",
-      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/863119a70b8b8ab920076479f7168d05da88a42d"
     },
     "stats": {
       "total": 5,
@@ -148,6 +148,25 @@
     },
     "coverage": 92.86,
     "test_count": 7,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "JoseAB32",
+    "commit": {
+      "date": "2025-09-02T04:21:22.000Z",
+      "message": "feat: Player 2 se puede adelantar y ganar, siempre qeu jugador uno este en 0",
+      "url": "https://github.com/israelantezana/TDDTennis-20252/commit/HEAD"
+    },
+    "stats": {
+      "total": 32,
+      "additions": 32,
+      "deletions": 0,
+      "date": "2025-09-02"
+    },
+    "coverage": 93.75,
+    "test_count": 10,
     "failed_tests": 0,
     "conclusion": "success"
   }
